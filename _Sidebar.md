@@ -1,6 +1,6 @@
 ## Home
 
-- [text](Home)
+- [Go to Home](Home)
 
 ## About
 
